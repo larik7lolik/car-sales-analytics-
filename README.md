@@ -53,7 +53,7 @@ python run_report.py
 
 ```
 car-sales-analytics/
-├── car_prices.csv              # Исходные данные (84 МБ, 558K записей)
+├── car_prices.csv              # Исходные данные (84 МБ, 558K записей) https://drive.google.com/file/d/1cvXLfLaYNGw6oZFzpiCsrwDI0sR0RZuL/view?usp=sharing
 ├── analyze_data.py             # Модуль анализа данных
 ├── generate_report.py          # Генератор PDF
 ├── run_report.py               # Главный скрипт ⭐
